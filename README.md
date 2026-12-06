@@ -21,6 +21,18 @@ terminal in the normal workflow.
   <em>F-Droid 2.0.3 running in a real desktop window, after a double-click launch.</em>
 </p>
 
+## Install
+
+[Download the latest Windows installer](https://github.com/Tagiyevffm/DroidRun/releases/latest)
+and run it. The package is per-user and does not require administrator rights. On first
+use, DroidRun downloads the official Android SDK components it needs after you accept
+Google's terms.
+
+Windows 11 protects default-app choices. The first time you open an APK, Windows may
+ask which app should handle it: choose **DroidRun** and select **Always**. If another
+APK tool currently owns the extension, set DroidRun in **Settings → Open Windows Default
+Apps** inside the app.
+
 ## What actually works
 
 - **Explorer integration.** The Windows installer registers a per-user `.apk`
