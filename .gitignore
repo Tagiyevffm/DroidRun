@@ -1,0 +1,10 @@
+node_modules
+dist
+src-tauri/target
+src-tauri/gen
+tools
+test-artifacts
+logs
+*.log
+.DS_Store
+.vscode
